@@ -278,3 +278,48 @@ flowchart LR
 * **Log every "Rev A $\to$ Rev B" change** in a simple `CHANGELOG.md` inside your repo—mistakes you catch and fix are your strongest proof of real engineering thinking.
 * **Never skip the hand-check** before running Python, EES, Ansys, or Abaqus.
 * **Publish one short LinkedIn update per stage**—by Stage 7, you will have an 8-part public engineering portfolio ready for internships, JobVision, and BSc thesis proposals.
+
+---
+
+## Resources & References
+
+### 1. Core Engineering Textbooks
+| Domain | Book & Authors | Used In |
+| :--- | :--- | :---: |
+| **Machine Design** | *Shigley’s Mechanical Engineering Design* — Budynas & Nisbett | Stages 0–2, 4–5 |
+| **Machine Design (Alt.)** | *Machine Design: An Integrated Approach* — Robert L. Norton | Stages 1–2, 5 |
+| **Materials Selection** | *Materials Selection in Mechanical Design* — Michael F. Ashby | Stage 0 |
+| **Materials Science** | *Materials Science and Engineering: An Introduction* — Callister & Rethwisch | Stages 0–1, 7 |
+| **Machining & Shop Reference** | *Machinery’s Handbook* — Oberg et al. | Stages 2–3 |
+| **GD&T** | *Geometric Dimensioning and Tolerancing* — Cogorno / Krulikowski | Stage 3 |
+| **Numerical Methods** | *Numerical Methods for Engineers* — Chapra & Canale | Stage 2 |
+| **Heat Transfer** | *Fundamentals of Heat and Mass Transfer* — Incropera & DeWitt | Stage 4 |
+| **Thermodynamics** | *Thermodynamics: An Engineering Approach* — Çengel & Boles | Stage 4 |
+| **Vibrations** | *Mechanical Vibrations* — Singiresu S. Rao | Stage 4 |
+| **Control Systems** | *Modern Control Engineering* — Ogata (or *Control Systems Engineering* — Nise) | Stage 5 |
+| **Measurements** | *Theory and Design for Mechanical Measurements* — Figliola & Beasley | Stage 5 |
+| **FEM** | *A First Course in the Finite Element Method* — Daryl L. Logan | Stage 6–7 |
+| **CFD** | *An Introduction to Computational Fluid Dynamics* — Versteeg & Malalasekera | Stage 6 |
+| **Manufacturing** | *Manufacturing Engineering and Technology* — Kalpakjian & Schmid | Stage 7 |
+| **Plasticity & Metallurgy** | *Mechanical Metallurgy* — George E. Dieter / *Plasticity* — William F. Hosford | Stage 7 |
+| **Fracture Mechanics** | *Fracture Mechanics: Fundamentals and Applications* — T. L. Anderson | Stage 7 |
+| **Engineering Economy** | *Engineering Economy* — Blank & Tarquin | Stage 7 |
+
+### 2. Engineering Standards & Industrial Catalogs
+* **Gears:** ANSI/AGMA 2001-D04, ISO 6336 (Parts 1–3), ISO 54 / DIN 780, ISO 1328
+* **Bearings & Seals:** ISO 281, [SKF Rolling Bearings Catalog](https://www.skf.com/), [Schaeffler / FAG Medias](https://medias.schaeffler.com/), [SKF Radial Shaft Seals](https://www.skf.com/)
+* **Shaft Hardware:** DIN 6885 (Keys), DIN 471 / DIN 472 (Retaining Rings)
+* **GD&T, Fits & Surface Finish:** ASME Y14.5-2018 / ISO 1101, ISO 286-1/2 (Limits & Fits), ISO 1302
+* **Bolts & Welds:** ISO 898-1, VDI 2230, AWS D1.1 / ISO 2553
+* **Thermal, Oils & Vibrations:** ISO/TR 14179-1/2, ISO 3448 (ISO VG Oils), ISO 20816-1/3
+* **3D Standard Part Libraries:** [TraceParts](https://www.traceparts.com/), [McMaster-Carr](https://www.mcmaster.com/), [MISUMI](https://us.misumi-ec.com/)
+
+### 3. Software Documentation & Official Learning Hubs
+* **SolidWorks:** [MySolidWorks](https://my.solidworks.com/) & Built-in SolidWorks Tutorials (Assemblies, Weldments, Drawings, GD&T)
+* **Python Scientific Stack:** [NumPy Docs](https://numpy.org/doc/), [SciPy Docs](https://docs.scipy.org/doc/scipy/), [Matplotlib Docs](https://matplotlib.org/stable/)
+* **MATLAB & Simulink:** [MathWorks Onramp Courses](https://matlabacademy.mathworks.com/) (MATLAB, Simulink, Control Design, Signal Processing)
+* **CoolProp:** [CoolProp Official Documentation & Python/EES Wrappers](http://www.coolprop.org/)
+* **EES:** [F-Chart Software EES Manual & Tutorials](https://fchartsoftware.com/ees/)
+* **Ansys:** [Ansys Innovation Courses (Free)](https://innovationspace.ansys.com/courses/) — Mechanical, Meshing, Fluent CFD, Contact & Modal
+* **Abaqus:** Dassault Systèmes SIMULIA Abaqus Documentation (Getting Started with Abaqus: Interactive Edition, Example Problems Guide, Benchmarks Guide)
+

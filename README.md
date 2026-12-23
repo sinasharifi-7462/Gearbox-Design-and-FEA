@@ -61,6 +61,8 @@ Gearbox-Design-and-FEA/
 ├── CHANGELOG.md                  # Engineering revision log (Rev A -> Rev B iterations)
 ├── docs/
 │   └── MASTER_PLAN.md            # Complete 8-stage self-directed syllabus & deliverables
+├── resources/
+│   └── README.md                 # Curated textbooks, catalogs, standards & software links
 ├── calculations/
 │   ├── python/                   # AGMA, shaft fatigue/deflection, Monte Carlo, costing
 │   ├── matlab/                   # Torsional vibrations, Campbell diagram, Simulink control
@@ -71,6 +73,12 @@ Gearbox-Design-and-FEA/
 │   └── abaqus/                   # Abaqus nonlinear contact, fracture & forming studies
 └── manufacturing/                # Routing sheets, DFMA studies, DFMEA & break-even analysis
 ```
+
+---
+
+## Resources
+
+A curated index of textbooks, international standards, bearing/seal catalogs, CAD part libraries, and official software documentation is maintained in [resources/README.md](resources/README.md) and at the end of [docs/MASTER_PLAN.md](docs/MASTER_PLAN.md#resources--references).
 
 ---
 

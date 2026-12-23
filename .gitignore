@@ -55,6 +55,9 @@ slprj/
 *.sel
 *.rpy*
 
+# Local copyrighted books/standards PDFs
+resources/local_pdfs/
+
 # LaTeX build files
 *.aux
 *.log
