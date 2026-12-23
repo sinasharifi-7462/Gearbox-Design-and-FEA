@@ -11,6 +11,7 @@
 
 This repository documents a self-directed, multi-stage mechanical engineering capstone project covering the full engineering lifecycle of a **two-stage industrial helical gearbox and drive skid**—from initial material selection and analytical sizing (following *Shigley’s Mechanical Engineering Design*) to parametric 3D CAD with GD&T, thermal-fluid and vibration modeling, 3D FEA/CFD verification, nonlinear manufacturing simulation, DFMA, and production costing.
 
+**Project Specification (RFP):** See [docs/RFP_Technical_Specification.md](docs/RFP_Technical_Specification.md)  
 **Full Learning & Execution Roadmap:** See [docs/MASTER_PLAN.md](docs/MASTER_PLAN.md)
 
 ---
@@ -60,7 +61,8 @@ Gearbox-Design-and-FEA/
 ├── README.md                     # Project overview, stack, roadmap & KPIs
 ├── CHANGELOG.md                  # Engineering revision log (Rev A -> Rev B iterations)
 ├── docs/
-│   └── MASTER_PLAN.md            # Complete 8-stage self-directed syllabus & deliverables
+│   ├── RFP_Technical_Specification.md  # Employer/Client RFP & baseline engineering spec
+│   └── MASTER_PLAN.md                  # Complete 8-stage self-directed syllabus & deliverables
 ├── resources/
 │   └── README.md                 # Curated textbooks, catalogs, standards & software links
 ├── calculations/
