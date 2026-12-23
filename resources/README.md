@@ -2,7 +2,14 @@
 
 This folder tracks datasheets, vendor catalogs, and study references for the **Two-Stage Industrial Helical Gearbox** project.
 
-> **Note:** Local copies of copyrighted textbooks or paid standards placed inside `resources/local_pdfs/` are automatically ignored by `.gitignore` so they are never accidentally pushed to GitHub.
+> **Note:** Local copies of copyrighted textbooks or paid standards placed inside `resources/` (`*.pdf`) or `resources/local_pdfs/` are automatically ignored by `.gitignore` so they are never accidentally pushed to GitHub.
+
+---
+
+## Local Textbooks (Tracked Locally, Ignored by Git)
+* **Shigley’s Mechanical Engineering Design** — Budynas & Nisbett, 11th Ed. (2020) *(Ch. 1–20 + Appendix A)*
+* **Engineering Materials 1: An Introduction to Properties, Applications and Design** — Michael F. Ashby & David R. H. Jones, 3rd Ed.
+* **Machine Elements Standards and Design Tables Handbook** — Valinezhad *(DIN/ISO tables)*
 
 ---
 
