@@ -1,0 +1,67 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.slxc
+
+# SolidWorks temporary & lock files
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
+*.swb
+*.swp
+
+# Ansys heavy solver & scratch files (keep scripts, plots, reports)
+*_files/
+*.rst
+*.rth
+*.rfl
+*.full
+*.emat
+*.esav
+*.db
+*.dbb
+*.cas.h5
+*.dat.h5
+*.msh.h5
+
+# Abaqus heavy solver & scratch files (keep .inp, .py scripts, plots, reports)
+*.odb
+*.odb_f
+*.lck
+*.com
+*.prt
+*.sim
+*.stt
+*.mdl
+*.res
+*.abq
+*.pac
+*.sel
+*.rpy*
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
